@@ -2,5 +2,5 @@
 <LanguageData>
   <ShowFlammabilityOverlayToggleButton>Toggle flammability overlay.
 
-Blue marks what will not catch fire. Red marks maximum flammability. Colors between show how easily something catches and how fast a fire grows on it. The tint stays see-through.</ShowFlammabilityOverlayToggleButton>
+Shows how easily things catch fire and how fast the flame grows.</ShowFlammabilityOverlayToggleButton>
 </LanguageData>
